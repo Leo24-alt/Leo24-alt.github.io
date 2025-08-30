@@ -1,0 +1,29 @@
+.formulario{
+    display: flex;
+    height: 800px;
+    background-color: rgb(129, 126, 126);
+    justify-content: space-between;
+}
+
+.anubiss {
+    height: 750px;
+    align-self: center;
+    margin-left: 10px;
+}
+
+.links {
+     display: flex;
+    align-items: flex-start;
+    color: rgb(0, 0, 0);
+    flex-direction: column;
+}
+
+.links li {
+    margin-left: 20px;
+    margin-right: 10px;
+}
+
+.links li a {
+    color: rgb(0, 0, 0);
+}
+
